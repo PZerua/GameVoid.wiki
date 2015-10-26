@@ -1,5 +1,11 @@
 Here are some useful links with GameBoy internals documentation:
 
+### Hexadecimal Reader:
+
+This is used to read ROM data, for debugging purpose.
+
+* http://www.handshake.de/user/chmaas/delphi/download/xvi32.zip
+
 ### ROM Header:
 
 * http://www.zophar.net/fileuploads/2/10597teazh/gbrom.txt

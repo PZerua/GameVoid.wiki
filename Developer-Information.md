@@ -8,6 +8,7 @@ This is used to read ROM data, for debugging purpose.
 
 ### ROM Header:
 
+* http://gbdev.gg8.se/wiki/articles/The_Cartridge_Header
 * http://www.zophar.net/fileuploads/2/10597teazh/gbrom.txt
 
 ### Memory Bank Controllers:

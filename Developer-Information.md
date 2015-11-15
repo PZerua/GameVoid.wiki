@@ -19,6 +19,10 @@ This is used to read ROM data, for debugging purpose.
 
 * http://marc.rawer.de/Gameboy/Docs/GBCPUman.pdf
 
+### Interrupts:
+
+* http://gbdev.gg8.se/wiki/articles/Interrupts
+
 ### CPU Opcodes:
 
 * http://www.pastraiser.com/cpu/gameboy/gameboy_opcodes.html
